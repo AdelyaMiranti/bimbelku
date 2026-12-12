@@ -3,6 +3,7 @@
 Aplikasi BimbelKu untuk mengelola jadwal bimbel.
 Fitur: Tambah jadwal, Edit jadwal, Hapus jadwal, dan Filter berdasarkan hari.
 Dibuat dengan Flutter.
+cara jalanin: flutter run
 
 ## Getting Started
 
