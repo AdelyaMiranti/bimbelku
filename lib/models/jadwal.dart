@@ -1,41 +1,21 @@
 class Jadwal {
-  final int? id;
   final String hari;
-  final String jam;
-  final String pelajaran;
-  final String tempat;
+  final String jamMulai;
+  final String jamSelesai;
+  final String mataPelajaran;
+  final String ruangan;
   final String pengajar;
+  final String materi;
+  final int pengingatMenit;
 
   Jadwal({
-    this.id,
     required this.hari,
-    required this.jam,
-    required this.pelajaran,
-    required this.tempat,
+    required this.jamMulai,
+    required this.jamSelesai,
+    required this.mataPelajaran,
+    required this.ruangan,
     required this.pengajar,
+    required this.materi,
+    required this.pengingatMenit,
   });
-
-  // Buat simpan ke SQLite
-  Map<String, dynamic> toMap() {
-    return {
-      'id': id,
-      'hari': hari,
-      'jam': jam,
-      'pelajaran': pelajaran,
-      'tempat': tempat,
-      'pengajar': pengajar,
-    };
-  }
-
-  // Buat baca dari SQLite
-  factory Jadwal.fromMap(Map<String, dynamic> map) {
-    return Jadwal(
-      id: map['id'],
-      hari: map['hari'],
-      jam: map['jam'],
-      pelajaran: map['pelajaran'],
-      tempat: map['tempat'],
-      pengajar: map['pengajar'],
-    );
-  }
 }
